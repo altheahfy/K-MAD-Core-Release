@@ -1,0 +1,9 @@
+<!doctype html><html lang="ja" data-display-standalone><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'"><title data-display-text="participantSettings">担当AIの設定</title><link rel="stylesheet" href="participants.css"></head><body>
+<h1 id="title" data-display-text="participantSettings">担当AIの設定</h1><p id="role"></p>
+<label><span data-display-text="displayName">表示名</span><input id="name" maxlength="120" autocomplete="off"></label>
+<details id="details"><summary data-display-text="participantNotes">説明・引き継いだ会話と資料</summary>
+<p data-display-text="participantScope">実際に継承した内容だけ記録します。空欄は非寄与の証明にはなりません。</p>
+<label><span data-display-text="conversationSource">会話・起動先の説明（空欄なら表示名を使用）</span><textarea id="connection" maxlength="4000"></textarea></label>
+<label><span data-display-text="independence">寄与・継承・独立性の説明</span><textarea id="nonContribution" maxlength="4000"></textarea></label>
+<label><span data-display-text="originalReferences">原会話・資料の参照（1行1件）</span><textarea id="sourceRefs"></textarea></label></details>
+<button id="submit" disabled data-display-text="reviewContents">内容を確認する</button><button id="cancel" data-display-text="cancel">キャンセル</button><p id="error" role="alert"></p><script src="participants.js"></script><script type="module" src="display-text.mjs"></script></body></html>

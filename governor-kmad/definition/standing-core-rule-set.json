@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "rule-set-default-development-drift-invariants",
+  "revision": 1,
+  "rules": [
+    {
+      "id": "SC-OUTCOME",
+      "title": "Minimum Sufficient Mechanism",
+      "definition": "Current Outcome / Acceptance Criteriaの自然な意味を、必要最小限のmechanismで満たす。将来可能性や一般化だけを理由とする不要なscope expansionを避ける。"
+    },
+    {
+      "id": "SC-BOUNDARY",
+      "title": "Layer A/B Boundary",
+      "definition": "governance/control mechanismと、その統治対象Productの責任境界を混同しない。"
+    },
+    {
+      "id": "SC-DIRECTNESS",
+      "title": "No Unjustified Intermediation",
+      "definition": "Outcome達成に不要な中間層、runtime、adapter、proxy、workflow等を追加しない。"
+    },
+    {
+      "id": "SC-AUTHORITY",
+      "title": "Operator-approved Basis Primacy",
+      "definition": "設計、実装、テスト、AI evaluation上の都合によって、Operatorが承認したOutcome / fixed implementation basisの意味またはscopeを無断変更しない。"
+    },
+    {
+      "id": "SC-PROXY",
+      "title": "Evidence Proportionality",
+      "definition": "必要なassuranceに比例したevidenceを用い、証明そのものを目的化した過剰なproxy、instrumentation、artifact、verification mechanismを追加しない。"
+    }
+  ]
+}

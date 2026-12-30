@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>K-MAD Matrix Viewer</title><link rel="stylesheet" href="styles.css"><script type="module" src="app.js"></script></head>
+<body><header><h1>K-MAD Matrix <span class="badge" data-display-text="readonly">読取専用</span></h1><button id="refresh" data-display-text="reload">再取得</button></header>
+<div id="fixture" hidden></div><details id="connection"><summary data-display-text="connection">接続情報</summary><pre id="identity"></pre></details>
+<section id="status" role="status"></section><section id="counts" data-display-label="savedCounts" aria-label="保存状態の集計" hidden><dl class="summary-cards">
+<div class="summary-card"><dt>Active Cells</dt><dd id="count-active"></dd></div>
+<div class="summary-card"><dt>Achieved</dt><dd id="count-achieved"></dd></div>
+<div class="summary-card"><dt>Gap</dt><dd id="count-gap"></dd></div>
+<div class="summary-card"><dt>Unassessed</dt><dd id="count-unassessed"></dd></div>
+</dl><p class="summary-aux"></p></section>
+<main><section id="matrix" aria-label="Matrix"></section><aside><h2 data-display-text="cellDetail">Cell詳細</h2><div id="detail">Cellを選んで根拠を確認</div></aside></main>
+<details id="orphans" hidden><summary data-display-text="orphanTitle">現在の定義に存在しない保存記録</summary><div></div></details>
+<footer><p data-display-text="readOnlyNote">観測された保存状態です。評価・編集は行いません。</p><p data-display-text="legacyViewerNote">Panel — この版では未提供　　Execution — この版では未提供</p></footer></body></html>

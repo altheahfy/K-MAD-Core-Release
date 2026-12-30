@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>K-MAD-Core を使ってみよう</title>@@CSP@@
+<style>@@STYLE@@</style></head><body>
+<header class="masthead"><p>@@EDITION@@ · @@VERSION@@</p><h1>K-MAD-Core を使ってみよう</h1>
+<nav aria-label="Language"><a href="#ja">日本語</a> · <a href="#en">English</a></nav></header>
+<main><aside id="drop-notice" class="drop-notice" role="status" aria-live="polite" hidden><p lang="ja"></p><p lang="en"></p></aside>
+<article lang="ja" id="ja"><h2>Windows版 無料プレビュー</h2><p>K-MAD-Coreは、複数のAIと協力してソフトウェアを開発するためのアプリケーションです。</p>
+<p>プレビュー期間中は、ユーザー登録不要で、すべての機能を無料でご利用いただけます。</p>
+<table><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><td>対応環境</td><td>Windows x64（64ビット）</td></tr><tr><td>利用料金</td><td>無料</td></tr><tr><td>ユーザー登録</td><td>不要</td></tr><tr><td>プロジェクト数</td><td>無制限</td></tr><tr><td>プレビュー期限</td><td>2027年6月30日まで（日本時間）</td></tr></tbody></table>
+<p>プレビュー期間終了後も、作成したプロジェクトの閲覧・取り出しが可能です。正式版の提供が遅れる場合は、開発を続けられるよう期限前に延長版の無料プレビューをご案内する予定です。インストール済みの版の期限は自動では延長されません。</p>
+<p class="note">※ AIサービスの利用には、各サービスの契約が別途必要になる場合があります。</p><h3>AIに案内してもらうこともできます</h3><p>普段お使いのAIにこのHTMLファイルを添付するか、ページの内容を貼り付けて、以下のように依頼してみてください。</p><blockquote id="ja-copy-intro" tabindex="-1">このページを読んで、K-MAD-Coreのダウンロード、インストール、AI接続を案内してください。いま必要な一手の経路と完了の目印を短く教えてください。確認できることは自分で調べ、私の判断や追加情報が必要な時だけ聞いてください。</blockquote><button type="button" data-copy="ja-copy-intro" data-done="コピーしました。" data-fallback="選択した内容を Ctrl+C でコピーしてください。">依頼文をコピー</button><span class="copy-status" role="status"></span><p>AIがこのページを参照できない場合は、ページの内容をコピーしてAIに渡してください。</p>
+<nav class="contents" aria-label="目次"><strong>目次</strong><ol><li><a href="#ja-sac">お使いのPCで利用できるか確認する</a></li><li><a href="#ja-download">ダウンロードする</a></li><li><a href="#ja-verify-zip">ダウンロードしたファイルを確認する</a></li><li><a href="#ja-extract">ZIPファイルを展開する</a></li><li><a href="#ja-verify-exe">インストーラーを確認する</a></li><li><a href="#ja-install">インストールする</a></li><li><a href="#ja-launch">K-MAD-Coreを起動する</a></li><li><a href="#ja-connect">AIを接続する</a></li></ol></nav>
+<section id="ja-sac"><h2>STEP 1　お使いのPCで利用できるか確認する</h2><p>@@USE_JA@@</p><p>現在のプレビュー版には電子署名が付与されていません。このため、Windowsのセキュリティ設定によってはご利用いただけない場合があります。</p>
+<p>Windows 11をお使いの方は、ダウンロードの前に以下をご確認ください。</p>
+<ol><li>Windowsのスタートメニューを開きます。</li><li>「Windows セキュリティ」と入力し、表示されたアプリを開きます。</li><li>「アプリとブラウザー コントロール」を選択します。</li><li>「スマート アプリ コントロールの設定」を開きます。</li></ol>
+<p>スマート アプリ コントロール（SAC）の現在の設定をご確認ください。</p>
+<h3>🟢 オフの場合</h3>
+<p>そのままSTEP 2へお進みください。</p>
+<h3>🔴 オンの場合</h3>
+<p>申し訳ありませんが、現在のプレビュー版では、SACがオンのPCをサポートしていません。</p>
+<p>SACは、電子署名のないアプリの実行を制限する場合があります。</p>
+<p>この機能を無効にすると、ほかのアプリに対する保護も低下するため、K-MAD-Coreを利用するために無効にすることはお勧めしません。</p>
+<p>現在、電子署名の取得を含め、対応方法を検討しています。今回はダウンロードをお控えください。</p>
+<h3>対応版のリリースを確認するには</h3>
+<p>GitHubのアカウントをお持ちの方は、公式リポジトリで「Watch」→「Custom」→「Releases」を選択すると、新しいバージョンの公開通知を受け取ることができます。</p>
+<p>GitHubのアカウントをお持ちでない方は、公式サイトで最新情報をご確認ください。</p>
+<p class="links"><a href="https://github.com/altheahfy/K-MAD-Core-Release">公式GitHubリポジトリ</a> · <a href="https://altheahfy.github.io/k-mad-jp-engineers/">K-MAD-Core公式サイト</a></p>
+<h3>🟡 評価モードの場合</h3>
+<p>ダウンロードに進むことができます。ただし、今後自動的にオンに切り替わった場合、K-MAD-Coreが起動できなくなる可能性があります。</p>
+<p>その場合、プレビュー期限の前後を問わず、作業の再開やプロジェクトの閲覧・取り出しができなくなる場合があります。</p>
+<p>保存済みのプロジェクト自体が消えることはありません。別の対応PCや将来の対応版で利用できるよう、.kmad ファイルと対応する .kmad.data フォルダーを一緒に保管してください。</p>
+<p>この点をご理解のうえ、ダウンロードするかどうかをご判断ください。</p>
+<p class="note">※ Windows 11で設定状態を確認できない場合は、ダウンロードをお待ちください。</p>
+<p class="note">※ Windows 10にはこの機能はありません。STEP 2へお進みください。</p></section>
+<section id="ja-download"><h2>STEP 2　ダウンロードする</h2>@@DOWNLOAD_JA@@<table><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><td>対象バージョン</td><td>@@VERSION@@</td></tr><tr><td>ファイル名</td><td>@@ZIP_NAME@@</td></tr><tr><td>ファイルサイズ</td><td>@@ZIP_BYTES@@ バイト</td></tr></tbody></table><p>ダウンロードが完了したら、ブラウザのダウンロード履歴から、保存したファイルの場所を開いてください。</p>
+<p>通常は「ダウンロード」フォルダーに保存されています。</p>
+<p>まだZIPファイルを開いたり、展開したりしないでください。</p>
+<p>次のSTEP 3で、ダウンロードしたファイルを確認します。</p>
+<p class="note">※ ダウンロードがセキュリティ機能によってブロックされた場合は、操作を中止してください。</p></section>
+<section id="ja-verify-zip" tabindex="-1"><h2 id="ja-verify-zip-title">STEP 3　ダウンロードしたファイルを確認する</h2>@@FIELD_JA_ZIP@@</section>
+<section id="ja-extract"><h2>STEP 4　ZIPファイルを展開する</h2>@@WAIT_JA_ZIP@@<div data-after="zip" hidden><p>STEP 3で一致した同じZIPファイルを右クリックし、「すべて展開」を選択してください。</p>
+<p>新しい展開先を確認して「展開」をクリックします。既存のフォルダーを上書きしないでください。</p>
+<p>展開すると、以下の4つのファイルが表示されます。</p>
+<table><thead><tr><th scope="col">ファイル</th><th scope="col">内容</th></tr></thead><tbody><tr><td>K-MAD-Core-Preview-〜.exe</td><td>K-MAD-Coreのインストーラー</td></tr><tr><td>START_HERE.txt</td><td>はじめにお読みください</td></tr><tr><td>CONNECT_AI.md</td><td>AI接続ガイド（日本語）</td></tr><tr><td>CONNECT_AI.en.md</td><td>AI接続ガイド（英語）</td></tr></tbody></table>
+<p>まだインストーラーは実行しないでください。</p>
+<p>次のSTEP 5で、インストーラーを確認します。</p></div></section>
+<section id="ja-verify-exe"><h2 id="ja-verify-exe-title">STEP 5　インストーラーを確認する</h2>@@FIELD_JA_EXE@@</section>
+<section id="ja-install"><h2>STEP 6　インストールする</h2>@@WAIT_JA_EXE@@@@UPDATE_JA@@<div data-after="exe" hidden><p>STEP 5で確認したEXEファイルをダブルクリックしてください。</p></div>
+<h3>Windowsの警告画面が表示された場合</h3>
+<p>現在のプレビュー版には電子署名が付与されていないため、以下のような警告が表示される場合があります。</p>
+
+<p>「詳細情報」をクリックすると、アプリ名と発行元が表示されます。環境によっては［実行］ボタンも表示されます。</p>
+
+
+<p>以下の条件をすべて満たしていることをご確認ください。</p>
+<ul><li>正規の配布元からダウンロードした。</li><li>現在のSTEP 3とSTEP 5の両方で「一致」と表示された。</li><li>表示されたアプリ名が今回のインストーラーと一致している。</li><li>警告が発行元不明に関するSmartScreenの警告に限られている。</li></ul>
+<p>Windowsから実行するかどうかの選択肢が表示された場合は、ご自身で一度だけ続行または中止を選択してください。</p>
+<p>ウイルスの検出、管理者による制限、その他のセキュリティ機能によるブロックが表示された場合や、警告の内容が判断できない場合は、操作を中止してください。</p>
+<p>Windowsのセキュリティ設定は変更しないでください。</p>
+<h3>インストール先を選択する</h3>
+<p>インストーラーが起動したら、利用条件を確認してください。同意した場合にインストール先へ進みます。複数のユーザーでPCを共有している場合は、他のユーザーが変更できないフォルダへのインストールを推奨します。</p>
+<p>通常は、最初に表示されている場所のままで構いません。</p>
+<p>希望する導入先を「参照…」でそのまま選ぶか、パスを入力してください。専用の K-MAD-Core-Preview フォルダを新設する場合は、「親フォルダを選んで専用先を作る…」を使えます。</p>
+<p>最後にインストール先を確認し、「インストール」をクリックします。</p></section>
+<section id="ja-launch"><h2>STEP 7　K-MAD-Coreを起動する</h2><p>インストールが完了したら、Windowsのスタートメニューから「K-MAD-Core-Preview」を開いてください。</p>
+<p>K-MAD-Coreの画面が表示されれば、インストールは完了です。</p></section>
+<section id="ja-connect"><h2>STEP 8　AIを接続する</h2><p>目的のProjectを開いてから接続します。新規なら「File → 新しいProject」で名前と保存先を選んで保存します。既存なら「File → 開く…」で .kmad を開きます。目的のProject名が表示されていればそのまま進めます。</p>
+<p>K-MAD-Coreでは、以下の4つの役割を分担して開発を進めます。</p>
+<table><thead><tr><th scope="col">役割</th><th scope="col">担当すること</th></tr></thead><tbody><tr><td>承認者（あなた）</td><td>開発の方向性や重要な判断を決定します。</td></tr><tr><td>戦略担当（S）</td><td>何を作るか、何を達成するかを一緒に考えます。</td></tr><tr><td>作者（A）</td><td>設計やプログラムの作成を担当します。</td></tr><tr><td>レビュー担当（R）</td><td>設計やプログラムに問題がないか、独立した立場で確認します。</td></tr></tbody></table>
+<p>それぞれが異なる役割を担い、互いに確認し合うことで、開発の質を高めます。</p>
+<h3>まずは戦略担当のAIを接続しましょう</h3>
+<p>STEP 4で展開したファイルの中から、CONNECT_AI.md を、お使いのAIのチャット画面に添付してください。</p>
+<p>そして、以下の文章を送信してください。</p>
+<blockquote id="ja-copy-s" tabindex="-1">同梱の CONNECT_AI.md を使い、あなたを戦略担当として接続したいです。現在の状況を確認し、いま必要な一手を、操作の終点と完了の目印まで短く案内してください。</blockquote><button type="button" data-copy="ja-copy-s" data-done="コピーしました。" data-fallback="選択した内容を Ctrl+C でコピーしてください。">依頼文をコピー</button><span class="copy-status" role="status"></span>
+<p>あとはAIの案内に従って操作してください。</p>
+<p>戦略担当の接続が完了したら、続いて作者、レビュー担当の接続を進めます。</p>
+<p>導入後はヘルプの「接続ガイドの場所を開く」「AIへの初回案内をコピー」も使えます。案内文だけでAIがガイドを読めない場合は、同じ版のファイルを一度添付してください。</p>
+<h3>操作に困ったときは</h3>
+<p>インストールや接続がうまくいかない場合は、どの操作で、どのようなメッセージが表示されたかをお知らせください。</p>
+<p>パスワードや接続資格などの秘密情報は送信しないでください。</p>
+<p>問い合わせの際は、停止した手順と表示内容をお知らせください。</p></section></article>
+<article lang="en" id="en"><h2>Free preview for Windows</h2><p>K-MAD-Core helps you develop software with several AI assistants.</p><p>Every feature is free during the preview. No K-MAD-Core account is required.</p><table><thead><tr><th scope="col">Item</th><th scope="col">Details</th></tr></thead><tbody><tr><td>Supported platform</td><td>Windows x64 (64-bit)</td></tr><tr><td>Price</td><td>Free</td></tr><tr><td>K-MAD-Core account</td><td>None required</td></tr><tr><td>Projects</td><td>Unlimited</td></tr><tr><td>Preview ends</td><td>June 30, 2027 (Japan time)</td></tr></tbody></table><p>This release ends at midnight JST at the start of July 1, 2027. You can still view and export existing projects afterward. If the full release is delayed, we plan to provide an extended free preview before the deadline. This installed release does not extend automatically. A separate AI service subscription may be required.</p><h3>Ask your AI to guide you</h3><p>Attach this HTML file or paste its text into your AI conversation.</p><blockquote id="en-copy-intro" tabindex="-1">Read this page and help me download and install K-MAD-Core and connect an AI. Give me the path and sign of success for the current meaningful step. Check what you can and ask when you need a decision or missing information.</blockquote><button type="button" data-copy="en-copy-intro" data-done="Copied." data-fallback="Press Ctrl+C to copy the selected text.">Copy request</button><span class="copy-status" role="status"></span>
+<nav class="contents" aria-label="On this page"><strong>On this page</strong><ol><li><a href="#en-sac">Check whether your PC can run the preview</a></li><li><a href="#en-download">Download the ZIP file</a></li><li><a href="#en-verify-zip">Verify the downloaded ZIP</a></li><li><a href="#en-extract">Extract the ZIP file</a></li><li><a href="#en-verify-exe">Verify the installer</a></li><li><a href="#en-install">Install K-MAD-Core</a></li><li><a href="#en-launch">Open K-MAD-Core</a></li><li><a href="#en-connect">Connect your AI</a></li></ol></nav>
+<section id="en-sac"><h2>STEP 1　Check whether your PC can run the preview</h2><p>@@USE_EN@@</p><p>The preview installer has no digital signature. Windows security settings can affect whether your PC can run it.</p><p>On Windows 11, check Smart App Control (SAC) before you download.</p><ol><li>Open the Start menu.</li><li>Search for Windows Security and open it.</li><li>Select App &amp; browser control.</li><li>Open Smart App Control settings.</li></ol><h3>Off</h3><p>Continue to Step 2.</p><h3>On</h3><p>Stop before downloading. Smart App Control can block unsigned apps, and turning it off would also reduce protection for other apps. Leave the setting on. We are evaluating options, including signing the installer.</p><h3>Check for a compatible release</h3><p>With a GitHub account, choose Watch → Custom → Releases on the official repository. You can also check the official site without an account.</p><p class="links"><a href="https://github.com/altheahfy/K-MAD-Core-Release">Official GitHub repository</a> · <a href="https://altheahfy.github.io/k-mad-en-engineers/">Official K-MAD-Core site</a></p><h3>Evaluation mode</h3><p>If SAC later turns on, Core may stop opening. That may prevent resuming development, viewing projects or exporting them, both during and after the preview. Your saved projects remain on disk. Keep each .kmad file with its matching .kmad.data folder for use on another supported PC or a compatible release. Decide whether to download with this in mind.</p><p>If you cannot verify SAC’s state on Windows 11, wait before downloading. Windows 10 does not have this feature.</p></section>
+<section id="en-download"><h2>STEP 2　Download the ZIP file</h2>@@DOWNLOAD_EN@@<table><thead><tr><th scope="col">Item</th><th scope="col">Details</th></tr></thead><tbody><tr><td>Version</td><td>@@VERSION@@</td></tr><tr><td>File name</td><td>@@ZIP_NAME@@</td></tr><tr><td>File size</td><td>@@ZIP_BYTES@@ bytes</td></tr></tbody></table><p>Open the downloaded file’s location from your browser history. Leave the ZIP unopened and unextracted until Step 3. Stop if Windows or your browser blocks the download.</p></section>
+<section id="en-verify-zip" tabindex="-1"><h2 id="en-verify-zip-title">STEP 3　Verify the downloaded ZIP</h2>@@FIELD_EN_ZIP@@</section>
+<section id="en-extract"><h2>STEP 4　Extract the ZIP file</h2>@@WAIT_EN_ZIP@@<div data-after="zip" hidden><p>In File Explorer, right-click the ZIP you verified in Step 3 and select Extract All. Confirm a new destination and select Extract. Do not overwrite an existing folder.</p><table><thead><tr><th scope="col">File</th><th scope="col">Purpose</th></tr></thead><tbody><tr><td>@@EXE_NAME@@</td><td>Installer</td></tr><tr><td>START_HERE.txt</td><td>Start here</td></tr><tr><td>CONNECT_AI.md</td><td>Japanese connection guide</td></tr><tr><td>CONNECT_AI.en.md</td><td>English connection guide</td></tr></tbody></table><p>Leave the installer unopened until you verify it in Step 5.</p></div></section>
+<section id="en-verify-exe"><h2 id="en-verify-exe-title">STEP 5　Verify the installer</h2>@@FIELD_EN_EXE@@</section>
+<section id="en-install"><h2>STEP 6　Install K-MAD-Core</h2>@@WAIT_EN_EXE@@@@UPDATE_EN@@<div data-after="exe" hidden><p>Double-click the installer you verified in Step 5.</p></div><h3>If Windows displays a warning</h3><p>The unsigned preview can trigger a SmartScreen warning.</p><p>More info shows the app name and publisher. Depending on your Windows settings, a Run button may also appear.</p><ul><li>The ZIP came from the designated official source.</li><li>Both Step 3 and Step 5 show Match for the current files.</li><li>The displayed application name matches this installer.</li><li>The message is only the SmartScreen warning for an unknown publisher.</li></ul><p>When all four conditions are met and Windows offers a choice, you may decide once whether to continue or stop. Stop if a threat is detected, a policy or another protection blocks the file, or you cannot identify the warning. Keep Windows protection settings unchanged.</p><h3>Review the terms and choose the installation folder</h3><p>Review the preview terms in the installer. Continue to the installation location after accepting them. If several people share this PC, install in a folder other users cannot modify.</p><p>The default location is usually appropriate. Browse to select the exact installation folder, or enter its path. Use Suggest a dedicated subfolder to choose its parent and propose a K-MAD-Core-Preview subfolder. Confirm the displayed path and select Install.</p></section>
+<section id="en-launch"><h2>STEP 7　Open K-MAD-Core</h2><p>After setup completes, open K-MAD-Core-Preview from the Windows Start menu. The Core window confirms you reached the app.</p></section>
+<section id="en-connect"><h2>STEP 8　Connect your AI</h2><p>Open the intended Project first. Choose File → New project to pick a name and folder and save it, or File → Open… to open an existing .kmad file. If the intended Project name already appears, continue with it.</p><h3>Start with your strategy AI</h3><table><thead><tr><th scope="col">Role</th><th scope="col">Responsibility</th></tr></thead><tbody><tr><td>Operator (you)</td><td>Decides the direction and approves important choices.</td></tr><tr><td>Strategy (S)</td><td>Helps decide what to build and what to achieve.</td></tr><tr><td>Author (A)</td><td>Designs and implements the work.</td></tr><tr><td>Reviewer (R)</td><td>Independently reviews the design and implementation.</td></tr></tbody></table><p>Attach CONNECT_AI.en.md from the extracted ZIP to the strategy AI’s conversation.</p><blockquote id="en-copy-s" tabindex="-1">Use the supplied CONNECT_AI.en.md to help connect you as Strategy. Check where I am and guide me through the current meaningful step, including where it ends and how I can tell it worked.</blockquote><button type="button" data-copy="en-copy-s" data-done="Copied." data-fallback="Press Ctrl+C to copy the selected text.">Copy request</button><span class="copy-status" role="status"></span><p>After Strategy connects, connect the Author and Reviewer. Core’s Help menu also opens the connection guide.</p><h3>If you get stuck</h3><p>Report the step and the message you saw. Keep passwords and connection credentials out of reports.</p><p>When contacting support, include the step where setup stopped and the message shown.</p></section></article></main><script>@@SCRIPT@@</script></body></html>

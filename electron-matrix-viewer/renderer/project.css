@@ -1,0 +1,222 @@
+body.project{display:block;height:auto;min-height:100vh;padding:0;margin:0;background:#f4f6f8;color:#17202a;font:14px 'Segoe UI','Yu Gothic UI',sans-serif;max-width:1600px;margin-inline:auto}
+.project header{display:block;padding:12px 24px;border:0;background:transparent}
+.project h1{font-size:26px;margin:0 0 8px;font-weight:650;overflow-wrap:anywhere}
+.project-labels,.project-notice{color:#64717d;line-height:1.6;margin:8px 0}
+.project nav{display:flex;gap:8px;margin-top:14px}
+.project button{font:inherit;color:#1f5f78;border:1px solid #d7dde3;border-radius:8px;background:white;padding:8px 16px;cursor:pointer}
+.project button:disabled{opacity:.5;cursor:default}
+.project button:hover:not(:disabled){outline:1px solid #1f5f78}
+.project button:focus-visible{outline:3px solid #1f5f78;outline-offset:2px}
+.project .project-header-row{display:flex;align-items:center;gap:8px;overflow-x:auto;min-width:0}
+.project header .project-header-row>h1,.project .project-header-row>.project-labels,.project .project-toolbar button{flex:0 0 auto;margin:0;border:1px solid #d7dde3;border-radius:8px;background:white;padding:5px 12px;font-size:14px;line-height:22px;min-height:34px;white-space:nowrap}
+.project header .project-header-row>h1{font-weight:700}
+.project .project-header-row>.project-labels{font-weight:400}
+.project nav.project-toolbar{flex:0 0 auto;margin:0;gap:8px}
+.project .project-notice:empty{display:none}
+.project>details,.project-counts{margin:0 24px 16px;color:#64717d}
+.project details{overflow-wrap:anywhere}
+.project summary{cursor:pointer;font-weight:600}
+.project main{display:grid;grid-template-columns:minmax(0,2fr) minmax(340px,.85fr);gap:20px;padding:0 24px 40px;margin:0}
+.project-scroll{overflow-x:auto;align-self:start}
+.project-grid{display:grid;gap:7px;min-width:max-content;align-items:stretch}
+.project-axis{min-height:64px;box-sizing:border-box;background:#e7edf1;border:1px solid #d7dde3;border-radius:8px;padding:9px;white-space:pre-wrap;font-weight:600;max-width:260px;overflow-wrap:anywhere}
+.project button.project-tile{min-height:74px;border-radius:8px;padding:9px;white-space:pre-wrap;text-align:left;font-weight:600;line-height:1.6;box-sizing:border-box}
+.project .project-cell-key,.project .project-cell-status{display:block}
+.project .draft-cell{background:#e7f2f6;color:#1f5f78}
+.project .achieved{color:#226b48;background:#e6f4ec}
+.project .gap{color:#a13d2d;background:#f9e9e6}
+.project .unassessed{color:#6c5a25;background:#f5efd9}
+.project .not-cell{background:#f2f3f4;border:1px dashed #a8b1b9;color:#64717d}
+.project .selected{outline:none;box-shadow:inset 0 0 0 2px #1f5f78}
+.project aside{width:auto;min-width:0;border:1px solid #d7dde3;background:white;border-radius:10px;padding:18px;align-self:start;position:static}
+.project h2{font-size:18px;margin:0 0 16px}.project h3{font-size:13px;color:#64717d;margin:18px 0 5px}
+.project pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;margin:0;line-height:1.65;color:#17202a;max-height:none}
+.project-condition{padding:1px 12px 12px;background:#e7f2f6;border-left:3px solid #1f5f78;margin:16px 0}
+.project-condition h3{color:#1f5f78}
+.project-review{padding:0 24px 24px}.project-review>details{background:white;border:1px solid #d7dde3;border-radius:8px;padding:18px;margin:12px 0}
+.project footer{padding:0 24px 24px;color:#64717d;border:0;line-height:1.65}
+@media(max-width:1050px){.project main{grid-template-columns:minmax(0,1fr)}.project aside{min-width:0}}
+
+/* Governor Strategic Matrix (fe9150a4): layout/tiles/detail/gaps as one group.
+   Project adaptation: scoped names, variable N bounds, compact independent cards. */
+html.project-adopted{scrollbar-gutter:stable;font-size:16px;line-height:normal}
+.project.project-adopted{font-size:16px;--ink:#17202a;--muted:#64717d;--line:#d7dde3;--surface:#fff;--accent:#1f5f78;--good:#226b48;--good-soft:#e6f4ec;--gap:#a13d2d;--gap-soft:#f9e9e6;--unknown:#6c5a25;--unknown-soft:#f5efd9}
+.project.project-adopted h1{font-size:clamp(1.45rem,2.3vw,2.15rem);font-weight:700;margin:0 0 6px}
+.project.project-adopted h2{font-size:1.2rem;margin:0 0 14px}
+.project.project-adopted h3{font-size:1rem;margin:18px 0 8px;color:var(--ink)}
+.project.project-adopted main.pmv-page{display:block;flex:none;grid-template-columns:none;min-width:0;max-width:1600px;margin:0 auto;padding:0 24px 40px;container-type:inline-size}
+.pmv-binding-line{color:var(--muted);font-size:.85rem;overflow-wrap:anywhere;margin:0 0 16px}
+.pmv-shell{width:100%;max-width:var(--pmv-shell-max);min-width:0;box-sizing:border-box}
+.pmv-panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 22px rgba(22,35,48,.06)}
+.pmv-summary,.pmv-workspace,.pmv-gap-panel{width:100%;min-width:0;box-sizing:border-box;margin-left:0;margin-right:0}
+.pmv-summary{display:grid;grid-template-columns:repeat(4,minmax(10rem,1fr));gap:10px;margin:0 0 16px;padding:0;border:0;background:transparent;overflow:visible}
+.pmv-metric{min-width:0;display:flex;align-items:center;gap:8px;padding:4px 16px;box-sizing:border-box}
+.pmv-metric strong{font-size:1.6rem;line-height:28px;flex:0 1 auto}
+.pmv-metric span{font-size:.875rem;line-height:20px;color:var(--muted);flex:1 1 auto}
+.pmv-metric strong,.pmv-metric span{margin:0;min-width:0;white-space:normal;overflow-wrap:anywhere}
+.pmv-summary:focus-visible{outline:3px solid rgba(31,95,120,.24)}
+.pmv-workspace{display:grid;grid-template-columns:minmax(0,2fr) minmax(340px,.85fr);gap:16px;align-items:start}
+.pmv-matrix-wrap{padding:14px;overflow-x:auto;min-width:0;box-sizing:border-box}
+.pmv-matrix{display:grid;gap:7px;width:100%}
+.pmv-axis,.pmv-row-label,.project.project-adopted button.pmv-cell{min-height:74px;border-radius:8px;border:1px solid var(--line);padding:9px;min-width:0;overflow-wrap:anywhere;box-sizing:border-box}
+.pmv-axis{min-height:64px;background:#eef1f4;font-size:.8rem;font-weight:650}
+.pmv-axis small,.pmv-row-label small{display:block;color:var(--muted);margin-top:5px;font-weight:400}
+.pmv-row-label{background:#f8f9fa;font-size:.85rem;font-weight:700}
+.project.project-adopted button.pmv-cell{width:100%;text-align:left;color:var(--ink);font:inherit;cursor:pointer;background:var(--unknown-soft);border-color:#ded19f;white-space:normal;line-height:normal}
+.project.project-adopted button.pmv-achieved{background:var(--good-soft);border-color:#a8d3bb}
+.project.project-adopted button.pmv-gap{background:var(--gap-soft);border-color:#dfb1aa}
+.project.project-adopted button.pmv-not-cell{display:grid;place-items:center;color:#a2aab1;background:#f2f3f4;border-color:var(--line);border-style:dashed;font-size:.8rem;text-align:center}
+.pmv-cell-key{display:block;font-weight:750}.pmv-cell-status{display:block;margin-top:8px;font-size:.75rem;font-weight:700}
+.pmv-not-cell .pmv-cell-key,.pmv-not-cell .pmv-cell-status{font-weight:400}
+.project.project-adopted button.pmv-cell:hover,.project.project-adopted button.pmv-cell:focus-visible{outline:3px solid rgba(31,95,120,.24);outline-offset:0}
+.project.project-adopted button.pmv-cell.pmv-selected{outline:3px solid var(--accent);box-shadow:none}
+.project.project-adopted aside.pmv-aside{display:block;width:auto;min-width:0;padding:0;border:0;background:transparent;border-radius:0}
+.pmv-detail,.pmv-gap-panel{padding:18px}.pmv-gap-panel{margin-top:16px}
+.pmv-gap-list{margin:0;padding-left:20px}.pmv-gap-list li{margin:8px 0}
+.project.project-adopted button.pmv-gap-link{min-height:0;border:0;padding:0;background:none;color:var(--gap);cursor:pointer;text-align:left;font:inherit;border-radius:0;overflow-wrap:anywhere}
+.project.project-adopted button.pmv-gap-link:hover{outline:none;text-decoration:underline}
+.project.project-adopted button.pmv-gap-link:focus-visible{outline:3px solid rgba(31,95,120,.24);outline-offset:2px}
+.pmv-detail-meta{color:var(--muted);font-size:.85rem;overflow-wrap:anywhere}
+.pmv-status-label{font-weight:700;background:transparent}.pmv-status-achieved{color:var(--good)}.pmv-status-gap{color:var(--gap)}.pmv-status-unassessed{color:var(--unknown)}
+.project.project-adopted pre{max-height:430px;overflow:auto;padding:12px 14px;border:1px solid var(--line);border-radius:8px;background:#f8f9fa;white-space:pre-wrap;overflow-wrap:anywhere;font:.82rem/1.55 'Cascadia Mono',Consolas,monospace}
+.project.project-adopted .project-condition{padding:0;background:transparent;border:0}
+@container (max-width:1050px){.pmv-workspace{grid-template-columns:minmax(0,1fr)}.pmv-matrix-wrap{max-width:var(--pmv-panel-max);width:100%}}
+@container (width < 670px){.pmv-summary{overflow-x:auto}}
+@supports not (container-type:inline-size){@media(max-width:1050px){.pmv-workspace{grid-template-columns:minmax(0,1fr)}.pmv-matrix-wrap{max-width:var(--pmv-panel-max);width:100%}}@media(max-width:718px){.pmv-summary{overflow-x:auto}}}
+@media(max-width:700px){.project.project-adopted main.pmv-page,.project.project-adopted header{padding-left:12px;padding-right:12px}}
+
+/* Visible even while reading a long comparison behind the ownerless dialog. */
+.revision-pending{position:fixed;top:0;left:0;right:0;z-index:100;margin:0;padding:10px 18px;background:#fff3cc;color:#302710;border-bottom:2px solid #8b6914;box-shadow:0 2px 5px #0002;}
+.project-review input[type=search]{display:block;width:min(650px,95%);padding:10px;margin:12px 0;}
+
+.project-review{scroll-margin-top:90px;}
+
+.project-decisions{margin:0 0 1rem;padding:1rem}.decision-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:1rem}.decision-cards>section{min-width:0;padding:1rem;border:1px solid #8886}.decision-cards pre{white-space:pre-wrap;overflow-wrap:anywhere}.assessment-entry-list{max-height:28rem;overflow:auto}.decision-cards button{margin:.4rem}
+
+/* Project navigation is presentation only; authority stays with native decisions. */
+.project [hidden]{display:none!important}
+.project nav.project-tabs{display:flex;gap:6px;width:100%;overflow-x:auto;margin:0 auto 18px;padding:0 24px;border-bottom:1px solid #d7dde3;max-width:1600px;box-sizing:border-box}
+.project .project-tabs button{flex:0 0 auto;white-space:nowrap;border:1px solid transparent;border-bottom-color:#d7dde3;border-radius:8px 8px 0 0;background:transparent;color:#64717d;padding:10px 16px;font:inherit;font-weight:700}
+.project .project-tabs button[aria-selected=true]{background:white;border-color:#d7dde3;border-bottom-color:white;color:#1f5f78}
+.project-tabs button:focus-visible{outline:3px solid #1f5f78;outline-offset:-3px}
+.project-execution{padding:24px;color:#64717d}
+.project-execution{max-width:1100px;margin:auto;color:#17202a;min-width:0}
+.project.project-adopted .project-execution pre{font:inherit;line-height:1.65;max-height:none;overflow:visible;background:#fbfcfd}
+.project-execution table{width:100%;table-layout:fixed;border-collapse:collapse;margin:16px 0}
+.project-execution th,.project-execution td{padding:10px;border:1px solid #ccd4dc;text-align:left;overflow-wrap:anywhere;vertical-align:top}
+.project-execution section{margin:18px 0}.project-execution details{margin:16px 0}
+.project-execution nav button[aria-pressed=true]{background:#263f56;color:white}
+#project-view-panel{min-width:0}
+
+/* r5: prose is the primary content, metadata is one compact region. */
+.project.project-adopted .project-decisions{width:100%;max-width:1100px;box-sizing:border-box;margin:0 auto 1rem;padding:22px}
+.project-decisions .decision-cards{display:flex;flex-direction:column;gap:24px}
+.project-decisions .decision-cards>section{width:100%;box-sizing:border-box;padding:20px 0 0;border:0;border-top:1px solid var(--line)}
+.project-decisions .decision-metadata{padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:#f8f9fa;font-size:.8125rem;line-height:1.45;margin-bottom:20px}
+.decision-metadata dl{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;margin:0}
+.decision-metadata dt{color:var(--muted)}
+.decision-metadata dd{margin:0 16px 0 0;font-weight:600;overflow-wrap:anywhere;min-width:0}
+.decision-proposal-links{display:flex;gap:6px 16px;flex-wrap:wrap;margin:6px 0}
+.decision-proposal-links a{color:var(--accent)}
+.project.project-adopted .project-decisions pre{font-family:inherit;font-size:1rem;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere;max-height:none;overflow:visible;background:#fbfcfd}
+.project-decisions .decision-prose{margin:18px 0}
+.project-decisions .assessment-entry-list{max-height:none;overflow:visible}
+.project-decisions .assessment-entry-list>details{margin:12px 0}
+.project.project-adopted .project-decisions .decision-technical pre{font:.82rem/1.55 'Cascadia Mono',Consolas,monospace;max-height:430px;overflow:auto}
+.project-decisions .decision-metadata summary{font-size:.8125rem}
+@media(max-width:700px){.project.project-adopted .project-decisions{padding:14px}}
+
+/* r7: same Governor surfaces, display-only proposal mode. */
+.view-controls{margin-bottom:12px}.display-mode{display:flex;justify-content:flex-end;gap:4px;flex-wrap:wrap}
+.display-mode button[aria-pressed=true]{background:var(--accent);color:white}
+.outcome-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.project.project-adopted button.pmv-proposed{border:2px solid var(--accent)}
+.metadata-pair{display:flex;align-items:baseline;gap:6px;max-width:100%;min-width:0}
+.metadata-pair dt{flex-shrink:0}.metadata-pair dd{margin-right:12px}
+.view-controls p{font-size:.85rem;color:var(--muted);margin:6px 0}
+.project.project-adopted .decision-observation pre,.project.project-adopted .proposal-evidence pre{font-family:inherit;font-size:1rem;max-height:none;overflow:visible}
+/* Execution keeps the workflow in sight while one selected document scrolls. */
+html:has(body.project){scrollbar-gutter:stable}
+body.project.exec-active{display:block;height:auto;overflow:auto}
+body.exec-active>.project-workspace{display:flex;flex-direction:column;gap:0;box-sizing:border-box;height:100dvh;min-height:0}
+body.exec-active>.project-workspace>header,body.exec-active>.project-workspace>.project-tabs{flex:none}
+body.exec-active>.project-workspace>.project-review{display:none}
+body.project.project-adopted.exec-active main.pmv-page{display:flex;flex:1 1 auto;min-height:0;width:100%;box-sizing:border-box;padding-bottom:8px}
+.exec-active #project-view-execution{display:flex;flex-direction:column;gap:6px;flex:1;min-height:0;min-width:0;padding:0}
+.exec-phase{display:flex;align-items:baseline;gap:12px;background:#145781;color:#fff;border-radius:7px;padding:8px 14px}
+.exec-phase small{font-weight:700;letter-spacing:.08em}.exec-phase span{margin-left:auto}
+.exec-cards{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.exec-cards>section,.exec-pane{background:white;border:1px solid #cdd7df;border-radius:8px;padding:8px 12px;min-width:0}
+.exec-heading,.exec-row,.exec-tabs{display:flex;align-items:center;gap:6px}
+.exec-heading{justify-content:space-between;margin-bottom:3px}.exec-heading h3,.exec-pane>h3{margin:0;font-size:1rem}
+.exec-heading>div{display:flex;gap:3px}.project .exec-cards button,.project .exec-tabs button{padding:3px 8px;min-height:24px;margin:0;font-size:.9rem}
+.exec-row{min-height:25px;border-top:1px solid #e7ecf0}.exec-row>button:first-child{border:1px solid transparent;text-align:left;background:transparent;color:#273846}
+.exec-row>span{margin-left:auto}.exec-status{font-weight:600;color:#35404a}
+.exec-status.done{color:#195f3d}.exec-status.current{color:#56616c}.exec-status.warning{color:#903c12}
+.project .exec-row button[aria-pressed=true],.project .exec-heading button[aria-pressed=true],.project .exec-tabs button[aria-selected=true]{background:#e1eff7;color:#123f60;border-color:#719db8}
+.exec-manual{font-size:.85rem;color:#465663}.exec-pane{flex:1;min-height:0;display:flex;flex-direction:column;gap:5px}
+.exec-content{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;overflow-wrap:anywhere;user-select:text}
+.project .exec-content pre{white-space:pre-wrap;max-height:none;overflow:visible;font:inherit;margin:2px 0 8px}
+.exec-content h3{font-size:.93rem;margin:3px 0}.exec-active button:focus-visible,.exec-content:focus-visible{outline:2px solid #00598d;outline-offset:1px}
+@media(max-width:760px),(max-height:575px){
+ body.exec-active>.project-workspace{display:block;height:auto}.project.project-adopted.exec-active main.pmv-page{display:block}
+ .exec-content{overflow:visible}.exec-phase,.exec-tabs{flex-wrap:wrap}
+}
+@media(max-width:760px){.exec-cards{grid-template-columns:1fr}}
+body.project.project-adopted.exec-active main.pmv-page{flex-direction:column}
+.exec-active #project-view-execution{align-self:stretch;margin:0;max-width:none}
+.exec-active .project-execution section{margin:0}
+.exec-active .project-execution h3{margin:2px 0}
+
+/* Keep the Design review reachable below the independently scrollable Plan. */
+.exec-active #project-view-execution:has(> .progress-board){overflow-y:auto;overscroll-behavior:contain}
+.exec-active #project-view-execution:has(> .progress-board) > .exec-pane{flex:1 0 14rem}
+.exec-active .progress-board{flex-shrink:0}
+
+/* Canonical progress projection; facts, verdict and currentness remain textual. */
+.progress-board { margin: 16px 0; min-width: 0; padding: 14px; border: 1px solid #ccd4de; border-radius: 8px; }
+.progress-board table { width: 100%; table-layout: fixed; border-collapse: collapse; }
+.progress-board th,.progress-board td { padding: 10px; border-bottom: 1px solid #ccd4de; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+.progress-board button { margin: 4px; white-space: normal; overflow-wrap: anywhere; }
+.progress-board pre,.progress-detail { white-space: pre-wrap; overflow-wrap: anywhere; min-width: 0; }
+.progress-detail { max-height: 65vh; overflow: auto; margin-top: 12px; }
+.project-freshness,.progress-current { font-size: 12px; color: #536170; }
+.progress-board nav { display: flex; flex-wrap: wrap; }
+.progress-status { color: #222; }
+.progress-board td > .progress-status { display: block; line-height: 1.5; }
+.progress-status.done { color: #195f3d; }
+.progress-status.current { color: #075988; }
+.progress-status.warning { color: #903c12; }
+.progress-status.failure { color: #a02020; }
+.exec-phase,.exec-row{flex-wrap:wrap;overflow-wrap:anywhere}
+.exec-heading{flex-wrap:wrap}.exec-row>button:first-child{flex-shrink:0}
+.completion-prose{padding:8px 0;border-bottom:1px solid #e7ecf0}
+.completion-prose h4{margin:6px 0}.completion-prose p{white-space:pre-wrap;margin:4px 0;line-height:1.6}
+.completion-prose dl{margin:6px 0}.completion-prose dt{font-weight:600;color:#405363}
+.completion-prose dd{margin:2px 0 10px 14px}.completion-prose li{margin:6px 0}
+@media(max-width:850px){.exec-cards{grid-template-columns:1fr}
+ body.exec-active>.project-workspace{display:block;height:auto}
+ .project.project-adopted.exec-active main.pmv-page{display:block}.exec-content{overflow:visible}
+ .exec-phase{position:sticky;top:0;z-index:1}}
+@media(max-width:700px) { .progress-board table,.progress-board tbody,.progress-board tr,.progress-board td,.progress-board th { display:block; width:auto; } }
+
+/* Current workflow position is independent of browsing selection and verdict. */
+.exec-rows{margin-left:12px}
+.exec-status.failure{color:#a02020}.exec-status.waiting{color:#56616c}
+.exec-row.is-current>.exec-status:is(.waiting,.current,.neutral){color:#075988}
+.project .exec-row button[aria-pressed=true]{background:#eef0f2;color:#273846;border-color:#737c85}
+.project .exec-row button:focus-visible{outline:2px solid #273846;outline-offset:2px}
+
+/* Pending data is visible before the asynchronous Project read completes. */
+.project-activity{display:flex;align-items:center;gap:12px;margin:10px 0;padding:12px 16px;border:1px solid #7da9c5;border-radius:8px;background:#e8f3fb;color:#143f5b;font-size:1.05rem;font-weight:600}
+.project-activity[hidden],.project-activity-spinner[hidden]{display:none}
+.project-activity.is-error{background:#fff1e6;border-color:#bb7043;color:#7e3514}
+.project-activity-spinner{flex:none;width:18px;height:18px;border:3px solid #abc7db;border-top-color:#185d87;border-radius:50%;animation:project-loading-spin .85s linear infinite}
+@keyframes project-loading-spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.project-activity-spinner{animation:none}}
+
+
+/* Keep each localized approval sentence on its own line. */
+.project-execution .progress-current,.project-execution p.exec-status,.project-execution .verification-conditions pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.project-execution .fail-entries summary{cursor:pointer;font-weight:600}
+.project-execution .fail-entries>p{margin:.35em 0}

@@ -1,0 +1,43 @@
+﻿K-MAD Community License
+Licensor: Yuji Kusunoki
+License version: 1.0
+Effective date: The date of K-MAD-Core's first official public release (Japan Standard Time)
+
+1. Scope
+These terms apply to the K-MAD-Core parts identified in the release's public inventory and notices. Separate third-party components remain subject to their own terms and notices. The released source is Source Available.
+
+2. Development, research and self-building
+Individuals and organizations may read, study and use K-MAD-Core at no charge for their own development, including commercial and contract work, and may modify and build it for internal use. No disclosure of internal changes, application or reporting is required. Attribution is optional when selling or delivering only the resulting work without providing K-MAD-Core, or when making an independent implementation inspired by the methodology.
+
+3. Redistribution of the official release
+You may redistribute an unmodified official distribution free of charge, including an earlier official version, if you preserve the link to the official source, the exact version, its license terms, copyright and third-party notices, and its preview expiry, and make them available to recipients. This permission covers official distribution packages. Redistribution of the published source requires the Licensor's prior individual permission. Avoid misleading recipients about the source or whether it has been modified. Third-party distribution of a modified release, and offering a product or service primarily as a replacement for K-MAD-Core, require individual permission.
+
+4. Provision of Core functionality to third parties
+You may offer K-MAD-Core, including an internally modified version, as a feature of a separate product or service through an integration, API, SaaS or cloud service, provided that you give attribution, do not distribute the modified software to third parties, and the product or service does not serve primarily as a replacement for K-MAD-Core. While the feature is offered, identify the feature, use of K-MAD-Core, K-MAD originator and original developer Yuji Kusunoki, and the official website in public technical documentation that requires no login. No in-product logo is required. A separate Commercial License agreement governs attribution exemptions and related exceptions.
+
+5. Preview and installation
+The official distribution, normal public-source launch and self-builds share the expiry of July 1, 2027 at 00:00 JST (June 30 at 15:00 UTC). During the preview, all features are free, with no Core account and no limit on concurrently active projects. Deliberately removing expiry or plan limits is prohibited. After expiry, existing projects remain available for viewing and export, and connections may be removed. This version does not extend automatically. Windows setup and updates require express acceptance before placing files. Acceptance does not require registration or external transmission.
+
+6. Breach and trademarks
+For a minor breach, the Licensor will give 30 days from notice to remedy it. If the breach is not remedied within that period, the Licensor may terminate this license. For a serious breach, the Licensor may terminate this license immediately without a remedy period and may take legal action. There is no monitoring or remote shutdown for enforcement. Accurate references to K-MAD, its adoption and compatibility are permitted. Individual permission is required to use K-MAD in the name of a product or service, to use the official logo as your own brand, or to claim official endorsement or partnership.
+
+7. Disclaimer of warranties and limitation of liability
+To the extent permitted by applicable law, K-MAD-Core is provided as is. The Licensor gives no express or implied warranty of fitness for a particular purpose, uninterrupted operation, or freedom from errors.
+
+Where liability for damages arising from the use of, or inability to use, K-MAD-Core results from ordinary negligence of the Licensor, its representatives or employees, liability is limited to direct and ordinary damages to the extent permitted by applicable law. This section does not exclude or limit liability arising from intentional misconduct or gross negligence, liability for death or personal injury, or any other liability or right that cannot be excluded or limited under applicable law.
+
+Language and interpretation
+If the Japanese and English versions differ in interpretation, the Japanese version prevails.
+
+Additional terms for Microsoft redistributable components in the Windows distribution
+
+Official release: 0.1.0-preview.1.trial.13   Addendum: 1.0
+These terms cover vcruntime140.dll and vcruntime140_1.dll (Visual C++ runtime), and d3dcompiler_47.dll and dxil.dll (redistributable Windows SDK versions), included as third-party components in this Windows distribution.
+
+Using the application
+You may use these components, unmodified and included in the official Windows distribution, to use K-MAD-Core. Use the two Windows SDK components on Microsoft Windows. Retain all copyright, trademark, patent and other proprietary notices.
+This addendum grants no right to distribute the components separately or to redistribute modified copies of them. Do not bypass technical limitations in these Microsoft components or reverse engineer, decompile or disassemble them beyond what applicable law permits. Do not use Microsoft trademarks in the names of your programs or use names or marks that suggest Microsoft supplies or endorses your product. Do not include the SDK components in malicious, deceptive or unlawful programs.
+Rights that applicable law does not allow these terms to restrict are reserved. Other third-party components, including open-source components, retain their respective licenses. The source-built dxcompiler.dll is covered by the DXC licenses in the bundled third-party notices.
+
+Passing the official distribution to others
+By redistributing this official release, you agree to this addendum and Section 3 of K-MAD Community License 1.0. Pass on the official distribution unchanged and without charge under that section. Preserve this addendum, component notices, terms of use, official download location, version, expiry and installer acceptance procedure. No right is granted to distribute the four Microsoft components on their own or to relicense their code under terms requiring source disclosure or granting a right to modify it. Require recipients to agree to the terms applicable to them before they use or redistribute the official distribution, and provide them with the same version of the terms and the accompanying acceptance instructions. Rights in Microsoft components obtained or modified independently are outside the scope of this official distribution.

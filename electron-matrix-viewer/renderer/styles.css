@@ -1,0 +1,25 @@
+:root{font-family:'Segoe UI',sans-serif;color:#172033;background:#f5f7fa;font-size:14px;line-height:1.5}*{box-sizing:border-box}body{margin:0;padding:16px;height:100vh;display:flex;flex-direction:column;gap:8px}header{display:flex;align-items:center;justify-content:space-between}h1{font-size:20px;margin:0}h2{font-size:17px;margin:0 0 8px}h3{font-size:14px;margin:12px 0 4px}.badge{font-size:12px;border:1px solid #64748b;border-radius:4px;padding:3px 7px;margin-left:12px}button{font:inherit;min-height:32px;cursor:pointer;border:1px solid #64748b;border-radius:4px;padding:6px 10px;background:white;color:inherit}button:focus-visible,summary:focus-visible{outline:3px solid #2563eb;outline-offset:2px}button:disabled{cursor:wait}#status{padding:12px;background:#e2e8f0;overflow-wrap:anywhere}.warning,#fixture{background:#fef3c7!important;color:#92400e;padding:12px}.error{background:#fee2e2!important;color:#991b1b}main{display:flex;gap:16px;flex:1;min-height:0}#matrix{flex:1;overflow:auto;background:white;border:1px solid #cbd5e1}aside{width:360px;display:flex;flex-direction:column;min-height:0;background:white;padding:12px;border:1px solid #cbd5e1}#detail{overflow:auto;flex:1}table{border-collapse:separate;border-spacing:0;min-width:100%}th,td{border-right:1px solid #cbd5e1;border-bottom:1px solid #cbd5e1;padding:8px;min-width:112px;height:56px;text-align:left;white-space:pre-wrap;overflow-wrap:anywhere}thead th{position:sticky;top:0;background:#e2e8f0;z-index:2}tbody th,thead th:first-child{position:sticky;left:0;min-width:180px;max-width:240px;background:#e2e8f0;z-index:1}thead th:first-child{z-index:3}td button{width:100%}.achieved{color:#166534;background:#dcfce7}.gap{color:#92400e;background:#fef3c7}.unassessed{color:#334155;background:#e2e8f0}.selected{outline:3px solid #2563eb}pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;margin:0}details{overflow:auto}summary{cursor:pointer}footer{font-size:12px}footer p{margin:0}#connection{max-height:180px}#orphans{max-height:180px}@media(max-width:1050px){aside{width:300px}}[hidden]{display:none!important}
+
+.definition-content section{padding:8px 0;border-top:1px solid #e2e8f0}.definition-content h4{margin:6px 0;font-size:14px;overflow-wrap:anywhere}.definition-content pre{margin:4px 0 12px}.definition-content .content-type{margin:8px 0;color:#475569}.definition-content ol{padding-left:24px}.definition-content li{margin:8px 0}
+
+#counts { flex:0 0 auto; min-width:0; }
+#counts .summary-cards { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px; margin:0; }
+#counts .summary-card { min-width:0; padding:6px 10px; border:1px solid #cbd5e1; border-radius:4px; background:#fff; }
+#counts dt { font-size:12px; line-height:16px; margin:0; overflow-wrap:anywhere; }
+#counts dd { font-size:22px; line-height:26px; font-weight:600; font-variant-numeric:tabular-nums; margin:0; overflow-wrap:anywhere; }
+#counts .summary-aux { font-size:12px; line-height:16px; margin:4px 0 0; overflow-wrap:anywhere; }
+@media(max-width:639px) { #counts .summary-cards { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:359px) { #counts .summary-cards { grid-template-columns:minmax(0,1fr); } }
+/* Noncanonical Draft uses the same safe document and native controls. */
+.draft-view{height:auto;min-height:100vh}
+.draft-view main{flex:none;min-height:240px;align-items:flex-start}
+#draft-matrix{flex:1;min-width:0;max-height:65vh;overflow:auto}
+#draft-detail{flex:0 0 36%;max-height:65vh;overflow:auto}
+#draft-identity{font-size:12px;color:#475569}
+.draft-toolbar{display:flex;gap:.6rem;flex-wrap:wrap;margin:1rem 0}
+#draft-dialog:not(:empty){padding:1rem;border:1px solid #8291a5;border-radius:.5rem;margin:1rem 0}
+#draft-dialog button{margin:.4rem}#draft-dialog input:not([type=checkbox]){min-width:18rem;padding:.6rem}
+#draft-dialog textarea{display:block;width:95%;margin:.8rem 0}
+#draft-root,#draft-identity{white-space:pre-wrap;overflow-wrap:anywhere}
+.draft-yes{border:2px solid #348a77}.draft-no{border:2px dashed #8993a3}
+#draft-detail pre{white-space:pre-wrap;overflow-wrap:anywhere}

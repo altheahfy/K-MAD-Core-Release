@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "tools": {
+    "rg": {
+      "version": "14.1.1",
+      "url": "https://github.com/BurntSushi/ripgrep/releases/download/14.1.1/ripgrep-14.1.1-x86_64-pc-windows-msvc.zip",
+      "archiveSha256": "d0f534024c42afd6cb4d38907c25cd2b249b79bbe6cc1dbee8e3e37c2b6e25a1",
+      "sha256": "f162b54de2adfc72d78adb1dbada2dedda111ae0a5e2f6e9500f4f909664c5d2",
+      "notice": {
+        "url": "https://raw.githubusercontent.com/BurntSushi/ripgrep/14.1.1/LICENSE-MIT",
+        "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f"
+      }
+    },
+    "ast-grep": {
+      "version": "0.40.0",
+      "url": "https://github.com/ast-grep/ast-grep/releases/download/0.40.0/app-x86_64-pc-windows-msvc.zip",
+      "archiveSha256": "3534f3905abf55fbce606b891b5e4f8b1083fe1168455b5d61affff678391107",
+      "sha256": "1f61f8ae1c205e766fae04d153052344b1fdd640e73b7b810004d87094eb19bd",
+      "notice": {
+        "url": "https://raw.githubusercontent.com/ast-grep/ast-grep/0.40.0/LICENSE",
+        "sha256": "81471889c77b2161a3e4dcdb1b2e6ca382e485766132d92d5fe1d7497e7dd2d9"
+      }
+    }
+  }
+}
